@@ -10,16 +10,16 @@
 
 ## Features
 
-- Dark gruvbox material colors
+- Light and dark gruvbox material colors
 - Status line with the model, thinking level, git branch and context
 - Shows running jobs ([pi-background](https://github.com/ingur/pi-background)) and subagents ([pi-subagents](https://github.com/ingur/pi-subagents))
 
 ## Install
 
-Requires pi 1.10+, Node 22.19+ and a dark terminal with a [Nerd Font](https://www.nerdfonts.com).
+Requires pi 1.10+, Node 22.19+ and a terminal with a [Nerd Font](https://www.nerdfonts.com).
 
 ```sh
 pi install git:github.com/ingur/pi-theme
 ```
 
-Then pick `gruvbox` under Theme in `/settings`. There is also a matching [herdr-theme](https://github.com/ingur/herdr-theme).
+In `/settings`, set Theme to `automatic`, choose `gruvbox-light` for light and `gruvbox-dark` for dark, then Apply. There is also a matching [herdr-theme](https://github.com/ingur/herdr-theme).

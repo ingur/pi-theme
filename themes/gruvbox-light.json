@@ -1,22 +1,22 @@
 {
   "$schema": "https://pi.dev/schemas/theme.schema.json",
-  "name": "gruvbox",
-  "appearance": "dark",
+  "name": "gruvbox-light",
+  "appearance": "light",
   "vars": {
-    "red": "#ea6962",
-    "green": "#a9b665",
-    "yellow": "#d8a657",
-    "blue": "#7daea3",
-    "pink": "#d3869b",
-    "aqua": "#89b482",
-    "muted": "#a0988a",
-    "dim": "#857b6b",
-    "box": "#6e6a62",
-    "line": "#45403d",
-    "block": "#1e2024",
-    "teal": "#233032",
-    "failed": "#2e1f20",
-    "found": "#473c2c"
+    "red": "#b33837",
+    "green": "#5d6e20",
+    "yellow": "#905c06",
+    "blue": "#326a70",
+    "pink": "#9a4862",
+    "aqua": "#396c49",
+    "muted": "#625c52",
+    "dim": "#70675a",
+    "box": "#948b80",
+    "line": "#c8c4bc",
+    "block": "#f6f5f2",
+    "teal": "#dceceb",
+    "failed": "#fcebe7",
+    "found": "#f8dfa1"
   },
   "colors": {
     "accent": "pink",
@@ -75,5 +75,10 @@
     "thinkingXhigh": "box",
     "thinkingMax": "box",
     "bashMode": "green"
+  },
+  "export": {
+    "pageBg": "#ffffff",
+    "cardBg": "block",
+    "infoBg": "teal"
   }
 }
